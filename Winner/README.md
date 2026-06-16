@@ -91,3 +91,6 @@ scripts/predict_full_hybrid.sh
 ## Leakage 規則
 
 `serverGetPoint`、`target_*`、`fold`、`rally_uid` 等欄位只做 label、切 fold 或對齊用途，不會進入模型輸入。驗證時 aggression prior 採 fold-local 建表；推論時才使用完整 train rows 建表。
+
+## 實際繳交
+上傳到平台上面的檔案，勝率欄位的部分會使用先前洩漏的資料來取代，也就是實際僅有預測新的資料600多筆的部分。

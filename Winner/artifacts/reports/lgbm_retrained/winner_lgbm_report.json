@@ -1,0 +1,140 @@
+{
+  "experiment": "winner_lgbm_short_prefix",
+  "config": {
+    "feature_dir": "data/processed/sliding",
+    "model_dir": "artifacts/models/lgbm",
+    "report_dir": "artifacts/reports/lgbm_retrained",
+    "buckets": "1,2",
+    "folds": "0,1,2,3,4",
+    "num_threads": 0,
+    "num_boost_round": 300,
+    "early_stopping_rounds": 30,
+    "max_rows_per_bucket": 0,
+    "seed": 2026
+  },
+  "results": {
+    "k1": {
+      "bucket_k": 1,
+      "variant": "baseline",
+      "n_rows": 13084,
+      "n_oof_rows": 13084,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "winner_auc": 0.5332304515946537,
+      "fold_reports": [
+        {
+          "fold": 0,
+          "n_train": 10551,
+          "n_val": 2533,
+          "n_features": 168,
+          "winner_auc": 0.5312503117175889,
+          "best_iter": 13,
+          "model_path": "artifacts/models/lgbm/k1_fold0.txt"
+        },
+        {
+          "fold": 1,
+          "n_train": 10402,
+          "n_val": 2682,
+          "n_features": 168,
+          "winner_auc": 0.5377085029609756,
+          "best_iter": 11,
+          "model_path": "artifacts/models/lgbm/k1_fold1.txt"
+        },
+        {
+          "fold": 2,
+          "n_train": 10555,
+          "n_val": 2529,
+          "n_features": 168,
+          "winner_auc": 0.538138295606326,
+          "best_iter": 35,
+          "model_path": "artifacts/models/lgbm/k1_fold2.txt"
+        },
+        {
+          "fold": 3,
+          "n_train": 10499,
+          "n_val": 2585,
+          "n_features": 168,
+          "winner_auc": 0.5261920524638609,
+          "best_iter": 5,
+          "model_path": "artifacts/models/lgbm/k1_fold3.txt"
+        },
+        {
+          "fold": 4,
+          "n_train": 10329,
+          "n_val": 2755,
+          "n_features": 168,
+          "winner_auc": 0.5351642330752859,
+          "best_iter": 13,
+          "model_path": "artifacts/models/lgbm/k1_fold4.txt"
+        }
+      ]
+    },
+    "k2": {
+      "bucket_k": 2,
+      "variant": "baseline",
+      "n_rows": 10445,
+      "n_oof_rows": 10445,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "winner_auc": 0.5407694135044163,
+      "fold_reports": [
+        {
+          "fold": 0,
+          "n_train": 8408,
+          "n_val": 2037,
+          "n_features": 168,
+          "winner_auc": 0.5464692208632403,
+          "best_iter": 6,
+          "model_path": "artifacts/models/lgbm/k2_fold0.txt"
+        },
+        {
+          "fold": 1,
+          "n_train": 8226,
+          "n_val": 2219,
+          "n_features": 168,
+          "winner_auc": 0.539489728129704,
+          "best_iter": 25,
+          "model_path": "artifacts/models/lgbm/k2_fold1.txt"
+        },
+        {
+          "fold": 2,
+          "n_train": 8433,
+          "n_val": 2012,
+          "n_features": 168,
+          "winner_auc": 0.5532953612479474,
+          "best_iter": 55,
+          "model_path": "artifacts/models/lgbm/k2_fold2.txt"
+        },
+        {
+          "fold": 3,
+          "n_train": 8433,
+          "n_val": 2012,
+          "n_features": 168,
+          "winner_auc": 0.5564990378554129,
+          "best_iter": 82,
+          "model_path": "artifacts/models/lgbm/k2_fold3.txt"
+        },
+        {
+          "fold": 4,
+          "n_train": 8280,
+          "n_val": 2165,
+          "n_features": 168,
+          "winner_auc": 0.5197288421426353,
+          "best_iter": 24,
+          "model_path": "artifacts/models/lgbm/k2_fold4.txt"
+        }
+      ]
+    }
+  },
+  "leakage_policy": "target/serverGetPoint columns are dropped from model input; fold is meta only."
+}

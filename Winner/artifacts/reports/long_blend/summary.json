@@ -1,0 +1,120 @@
+{
+  "experiment": "winner_long_prefix_tactical_d_blend_5fold",
+  "inputs": {
+    "d_oof": "outputs/winner_predictions_d_tactical_compare_5fold/d_tcn_lstm_ctx_oof.csv",
+    "tactical_oof": "outputs/winner_long_prefix_gnn_hmm_player_tactical_5fold/oof_predictions.csv"
+  },
+  "grid_step": 0.1,
+  "base_metrics": {
+    "p_d": {
+      "label": "p_d",
+      "n_rows": 40612,
+      "prefix_ge3_auc": 0.5987460278810254,
+      "prefix_3_5_n_rows": 23049,
+      "prefix_3_5_auc": 0.6221679045579531,
+      "prefix_ge6_n_rows": 17563,
+      "prefix_ge6_auc": 0.5541465485869943
+    },
+    "p_gnn": {
+      "label": "p_gnn",
+      "n_rows": 40612,
+      "prefix_ge3_auc": 0.5852325026040682,
+      "prefix_3_5_n_rows": 23049,
+      "prefix_3_5_auc": 0.5899697313866947,
+      "prefix_ge6_n_rows": 17563,
+      "prefix_ge6_auc": 0.5638003153010496
+    },
+    "p_hmm": {
+      "label": "p_hmm",
+      "n_rows": 40612,
+      "prefix_ge3_auc": 0.5769036104964558,
+      "prefix_3_5_n_rows": 23049,
+      "prefix_3_5_auc": 0.5970876208535175,
+      "prefix_ge6_n_rows": 17563,
+      "prefix_ge6_auc": 0.5359512256044373
+    },
+    "p_player": {
+      "label": "p_player",
+      "n_rows": 40612,
+      "prefix_ge3_auc": 0.5357268500531804,
+      "prefix_3_5_n_rows": 23049,
+      "prefix_3_5_auc": 0.5359363540597983,
+      "prefix_ge6_n_rows": 17563,
+      "prefix_ge6_auc": 0.5347637758104749
+    },
+    "p_blend_equal": {
+      "label": "p_blend_equal",
+      "n_rows": 40612,
+      "prefix_ge3_auc": 0.595019917310772,
+      "prefix_3_5_n_rows": 23049,
+      "prefix_3_5_auc": 0.6068168011555763,
+      "prefix_ge6_n_rows": 17563,
+      "prefix_ge6_auc": 0.5656522226311764
+    }
+  },
+  "best_fixed_grid": {
+    "label": "grid_d0.3_gnn0.1_hmm0.1_player0.5",
+    "n_rows": 40612,
+    "prefix_ge3_auc": 0.607900523546715,
+    "prefix_3_5_n_rows": 23049,
+    "prefix_3_5_auc": 0.6263432516208883,
+    "prefix_ge6_n_rows": 17563,
+    "prefix_ge6_auc": 0.5730810432117546,
+    "w_p_d": 0.3,
+    "w_p_gnn": 0.1,
+    "w_p_hmm": 0.1,
+    "w_p_player": 0.5
+  },
+  "nested_grid": {
+    "label": "nested_grid",
+    "n_rows": 40612,
+    "prefix_ge3_auc": 0.6060889070898497,
+    "prefix_3_5_n_rows": 23049,
+    "prefix_3_5_auc": 0.6242096654171782,
+    "prefix_ge6_n_rows": 17563,
+    "prefix_ge6_auc": 0.5714289160320312
+  },
+  "nested_decisions": [
+    {
+      "fold": 0,
+      "train_auc": 0.6067782915834887,
+      "w_p_d": 0.3,
+      "w_p_gnn": 0.2,
+      "w_p_hmm": 0.1,
+      "w_p_player": 0.4
+    },
+    {
+      "fold": 1,
+      "train_auc": 0.6107666885927958,
+      "w_p_d": 0.3,
+      "w_p_gnn": 0.1,
+      "w_p_hmm": 0.2,
+      "w_p_player": 0.4
+    },
+    {
+      "fold": 2,
+      "train_auc": 0.6085716560264567,
+      "w_p_d": 0.3,
+      "w_p_gnn": 0.2,
+      "w_p_hmm": 0.1,
+      "w_p_player": 0.4
+    },
+    {
+      "fold": 3,
+      "train_auc": 0.6114030302907976,
+      "w_p_d": 0.3,
+      "w_p_gnn": 0.1,
+      "w_p_hmm": 0.1,
+      "w_p_player": 0.5
+    },
+    {
+      "fold": 4,
+      "train_auc": 0.6041734672342316,
+      "w_p_d": 0.3,
+      "w_p_gnn": 0.1,
+      "w_p_hmm": 0.1,
+      "w_p_player": 0.5
+    }
+  ],
+  "leakage_policy": "Fixed grid is diagnostic on OOF rows. nested_grid chooses weights per held-out fold using only the other folds, then applies to the held-out fold."
+}

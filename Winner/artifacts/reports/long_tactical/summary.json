@@ -1,0 +1,77 @@
+{
+  "experiment": "winner_long_prefix_gnn_hmm_player",
+  "scope": "prefix>=3 serverGetPoint AUC only",
+  "config": {
+    "clean_rows_csv": "/workspace/AICPU/data/processed/core/clean_rows.csv",
+    "prefix_samples_csv": "/workspace/AICPU/data/processed/core/prefix_samples.csv",
+    "out_dir": "outputs/winner_long_prefix_gnn_hmm_player_tactical_5fold",
+    "checkpoint_dir": "outputs/checkpoints_long_prefix_gnn_hmm_player_tactical_5fold",
+    "folds": "0,1,2,3,4",
+    "epochs": 20,
+    "min_epochs": 5,
+    "patience": 5,
+    "min_delta": 0.001,
+    "batch_size": 256,
+    "num_workers": 0,
+    "max_len": 7,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "weight_decay": 0.0001,
+    "dropout": 0.15,
+    "grad_clip": 1.0,
+    "hmm_alpha": 8.0,
+    "hmm_min_count": 8,
+    "max_train_rows_per_fold": 0,
+    "device": "auto",
+    "seed": 2026,
+    "overwrite": false
+  },
+  "fold_best_gnn_auc": {
+    "0": 0.5870497732564892,
+    "1": 0.5885859100001298,
+    "2": 0.5773795226262385,
+    "3": 0.5905138661070057,
+    "4": 0.6040802919086466
+  },
+  "tactical_context_fields": [
+    "first_attack_side",
+    "first_attack_action_group",
+    "first_attack_strike_bin",
+    "first_aggr_side",
+    "first_aggr_action_group",
+    "first_aggr_strike_bin",
+    "last_aggr_side",
+    "server_attack_count",
+    "receiver_attack_count",
+    "server_aggr_count",
+    "receiver_aggr_count",
+    "attack_balance_bin",
+    "aggr_balance_bin",
+    "server_kill_seen",
+    "receiver_kill_seen"
+  ],
+  "metrics": {
+    "prefix_ge3": {
+      "n_rows": 40612,
+      "p_gnn_auc": 0.5852325026040682,
+      "p_hmm_auc": 0.5769036104964558,
+      "p_player_auc": 0.5357268500531804,
+      "p_blend_equal_auc": 0.595019917310772
+    },
+    "prefix_3_5": {
+      "n_rows": 23049,
+      "p_gnn_auc": 0.5899697313866947,
+      "p_hmm_auc": 0.5970876208535175,
+      "p_player_auc": 0.5359363540597983,
+      "p_blend_equal_auc": 0.6068168011555763
+    },
+    "prefix_ge6": {
+      "n_rows": 17563,
+      "p_gnn_auc": 0.5638003153010496,
+      "p_hmm_auc": 0.5359512256044373,
+      "p_player_auc": 0.5347637758104749,
+      "p_blend_equal_auc": 0.5656522226311764
+    }
+  },
+  "leakage_policy": "GNN folds train on fold!=validation fold; HMM-like priors fit on fold!=validation fold; tactical features are computed only from observed strokes up to prefix_len; player prior uses fold-safe eval context from sequence_winner_context."
+}

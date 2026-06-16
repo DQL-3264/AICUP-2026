@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-05-04T09:07:14.630187+00:00",
+  "inputs": {
+    "train_path": "data/raw/train.csv",
+    "test_path": "data/raw/test.csv",
+    "train_sha256": "c3b716ea925a0a16c8b051932559f25ea9492cbea78cd9bf3af7f38ef9477379",
+    "test_sha256": "d5ea0af5272f5fcbc291b4ef81fc9511d9a296f0f7e5e1773b8a8160fcb8c65e"
+  },
+  "hashes": {
+    "rally_table": "4541244c4554ba0d15009606f651f753eb07002966a8c14729a5fcb520a307b3",
+    "fold_assignments": "ab1e1ba16fae53542b07bb7bef9f0cdb810361846052979495d16ba175552636",
+    "prefix_samples": "97ef2f5c3d31d3bd54852c1b5edd6b09a9facd120a9e8441e2a4c47e33a75065",
+    "test_prefix_samples": "1c687a122a42f91d2eac1d25f49634215f032dd85060705e5f55082ec5aa2750"
+  },
+  "cleaning": {
+    "input_rows": 84707,
+    "output_rows": 83602,
+    "strict_padding_rows_dropped": 1105,
+    "non_padding_point_zero_rows": 14158
+  },
+  "folds": {
+    "n_folds": 5,
+    "effective_folds": 5,
+    "seed": 42,
+    "group_column": "match"
+  },
+  "rows": {
+    "rallies": 14995,
+    "prefix_samples": 68607,
+    "test_prefix_samples": 1236
+  },
+  "targets": {
+    "invalid_point_targets": 14158,
+    "valid_point_targets": 54449,
+    "point_target_policy": "keep_in_context_mask_as_target_when_pointId_zero"
+  },
+  "prefix_sampling": {
+    "strategy": "all",
+    "base_prefix_samples": 68607,
+    "augmentation_multiplier": 1.0
+  },
+  "leakage_guards": {
+    "forbidden_input_columns": [
+      "serverGetPoint"
+    ],
+    "split_before_prefix_expansion": true,
+    "grouped_by_match": true,
+    "player_style_out_of_fold": true
+  },
+  "test_context_distribution": {
+    "1": 0.3220064724919094,
+    "2": 0.24029126213592233,
+    "3": 0.16666666666666666,
+    "4": 0.09627831715210355,
+    "5": 0.06634304207119741,
+    "6": 0.03964401294498382,
+    "7": 0.021844660194174758,
+    "8": 0.015372168284789644,
+    "9": 0.007281553398058253,
+    "10": 0.006472491909385114,
+    "11": 0.0040453074433656954,
+    "12": 0.003236245954692557,
+    "13": 0.0040453074433656954,
+    "14": 0.003236245954692557,
+    "15": 0.0008090614886731392,
+    "16": 0.0008090614886731392,
+    "18": 0.0008090614886731392,
+    "24": 0.0008090614886731392
+  },
+  "artifacts": {
+    "clean_rows": {
+      "path": "data/processed/core/clean_rows.csv",
+      "sha256": "ba3abb3b4880575f7eaaa0ef8daf3362517ec7134d1ab3de2c294c77a6bcdb38"
+    },
+    "rally_table": {
+      "path": "data/processed/core/rally_table.csv",
+      "sha256": "01bd0a6257869388190156f1acf0b6073c44445d17abae5dee3de775d9c55f6f"
+    },
+    "fold_assignments": {
+      "path": "data/processed/core/fold_assignments.csv",
+      "sha256": "57dbbca06e6010f66c215861e78720a83f91141be72a0236fc98afeb1495e236"
+    },
+    "prefix_samples": {
+      "path": "data/processed/core/prefix_samples.csv",
+      "sha256": "24e465d1f8517a7c06f8a0aea8524baa6babb10c99ad5d4194323d5a325a6f37"
+    },
+    "test_prefix_samples": {
+      "path": "data/processed/core/test_prefix_samples.csv",
+      "sha256": "eb5b0e8d0d16abb86f4fbcb9e8026446ec10970cae664f5f125606af32f6b01e"
+    },
+    "clean_test_rows": {
+      "path": "data/processed/core/clean_test_rows.csv",
+      "sha256": "454ffa6d39d89aa12ab4e2111dab57257ff7a458005b6bff5e2d2132c6921718"
+    },
+    "player_style_features": {
+      "path": "data/processed/core/player_style_features.csv",
+      "sha256": "bc86820e29d5333ec03004df697aa178b4f5d9a077c0a286369d52e9f0398e6f"
+    }
+  },
+  "test_cleaning": {
+    "input_rows": 3589,
+    "output_rows": 3589,
+    "strict_padding_rows_dropped": 0,
+    "non_padding_point_zero_rows": 12
+  }
+}

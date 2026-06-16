@@ -1,0 +1,10 @@
+[project]
+name = "final-code-winner-lgbm-gnn"
+version = "1.0.0"
+description = "Standalone serverGetPoint winner model: LightGBM + short-prefix GNN hybrid."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

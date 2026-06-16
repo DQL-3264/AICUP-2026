@@ -1,0 +1,227 @@
+{
+  "experiment": "winner_lgbm_gnn_aggression_blend",
+  "note": "Primary deployable metrics are nested_global/nested_per_prefix. Fixed alpha sweep is diagnostic on the same OOF rows.",
+  "inputs": {
+    "lgbm_oof": "/workspace/AIICU/outputs/prefix_trees/winner_graph_embed_prefix12_5fold/winner_oof_predictions.csv",
+    "gnn_oof": "/workspace/AIICU/outputs/prefix_trees/short_prefix_feature_gnn/oof_predictions.csv",
+    "feature_dir": "/workspace/AIICU/data/processed/sliding",
+    "train_csv": "/workspace/AIICU/data/raw/train.csv"
+  },
+  "config": {
+    "alphas": [
+      -1.0,
+      -0.5,
+      -0.25,
+      -0.1,
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "prior_alpha": 8.0,
+    "min_count": 8,
+    "base_lgbm_weight": 0.6
+  },
+  "n_rows": 23529,
+  "row_counts_by_prefix": {
+    "1": 13084,
+    "2": 10445
+  },
+  "metrics": [
+    {
+      "label": "lgbm",
+      "n_rows": 23529,
+      "pooled_auc": 0.5732837600597661,
+      "k1_auc": 0.5332304515946537,
+      "k2_auc": 0.5407694135044163,
+      "delta_pooled_vs_base": -0.004809745612037619,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    },
+    {
+      "label": "gnn",
+      "n_rows": 23529,
+      "pooled_auc": 0.569962400623004,
+      "k1_auc": 0.5188220894871651,
+      "k2_auc": 0.5323970660029188,
+      "delta_pooled_vs_base": -0.00813110504879977,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    },
+    {
+      "label": "base_lgbm0p6_gnn0p4",
+      "n_rows": 23529,
+      "pooled_auc": 0.5780935056718037,
+      "k1_auc": 0.536960967931303,
+      "k2_auc": 0.5478193622776331,
+      "delta_pooled_vs_base": 0.0,
+      "lgbm_weight": 0.6,
+      "alpha": NaN
+    },
+    {
+      "label": "aggression_prior",
+      "n_rows": 23529,
+      "pooled_auc": 0.5596585452264239,
+      "k1_auc": 0.5065767671577339,
+      "k2_auc": 0.525496393155364,
+      "delta_pooled_vs_base": -0.018434960445379844,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    },
+    {
+      "label": "base_plus_aggr_alpha_-1",
+      "n_rows": 23529,
+      "pooled_auc": 0.5207706985849154,
+      "k1_auc": 0.5128496316230728,
+      "k2_auc": 0.5166747828993846,
+      "delta_pooled_vs_base": -0.057322807086888306,
+      "lgbm_weight": 0.6,
+      "alpha": -1.0
+    },
+    {
+      "label": "base_plus_aggr_alpha_-0.5",
+      "n_rows": 23529,
+      "pooled_auc": 0.5639321211649151,
+      "k1_auc": 0.5244345785817577,
+      "k2_auc": 0.5333016566834325,
+      "delta_pooled_vs_base": -0.014161384506888641,
+      "lgbm_weight": 0.6,
+      "alpha": -0.5
+    },
+    {
+      "label": "base_plus_aggr_alpha_-0.25",
+      "n_rows": 23529,
+      "pooled_auc": 0.5747682081384327,
+      "k1_auc": 0.5328139256583228,
+      "k2_auc": 0.5416679198803467,
+      "delta_pooled_vs_base": -0.0033252975333710744,
+      "lgbm_weight": 0.6,
+      "alpha": -0.25
+    },
+    {
+      "label": "base_plus_aggr_alpha_-0.1",
+      "n_rows": 23529,
+      "pooled_auc": 0.5773797474590194,
+      "k1_auc": 0.5364727078170703,
+      "k2_auc": 0.5457144416211741,
+      "delta_pooled_vs_base": -0.000713758212784299,
+      "lgbm_weight": 0.6,
+      "alpha": -0.1
+    },
+    {
+      "label": "base_plus_aggr_alpha_0",
+      "n_rows": 23529,
+      "pooled_auc": 0.5780935056718037,
+      "k1_auc": 0.536960967931303,
+      "k2_auc": 0.5478193622776331,
+      "delta_pooled_vs_base": 0.0,
+      "lgbm_weight": 0.6,
+      "alpha": 0.0
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.05",
+      "n_rows": 23529,
+      "pooled_auc": 0.5781551528686273,
+      "k1_auc": 0.5365491307325986,
+      "k2_auc": 0.5485423039401727,
+      "delta_pooled_vs_base": 6.164719682355546e-05,
+      "lgbm_weight": 0.6,
+      "alpha": 0.05
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.1",
+      "n_rows": 23529,
+      "pooled_auc": 0.5781015816761963,
+      "k1_auc": 0.5359163031569844,
+      "k2_auc": 0.5491115499463625,
+      "delta_pooled_vs_base": 8.076004392565395e-06,
+      "lgbm_weight": 0.6,
+      "alpha": 0.1
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.2",
+      "n_rows": 23529,
+      "pooled_auc": 0.5776845139945567,
+      "k1_auc": 0.5341486841496325,
+      "k2_auc": 0.5496500300350357,
+      "delta_pooled_vs_base": -0.0004089916772470614,
+      "lgbm_weight": 0.6,
+      "alpha": 0.2
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.3",
+      "n_rows": 23529,
+      "pooled_auc": 0.5770643945641478,
+      "k1_auc": 0.5320941752011241,
+      "k2_auc": 0.5497857980392009,
+      "delta_pooled_vs_base": -0.0010291111076559112,
+      "lgbm_weight": 0.6,
+      "alpha": 0.3
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.5",
+      "n_rows": 23529,
+      "pooled_auc": 0.5756570409025827,
+      "k1_auc": 0.5281476846183425,
+      "k2_auc": 0.5491665000179469,
+      "delta_pooled_vs_base": -0.0024364647692209918,
+      "lgbm_weight": 0.6,
+      "alpha": 0.5
+    },
+    {
+      "label": "base_plus_aggr_alpha_0.75",
+      "n_rows": 23529,
+      "pooled_auc": 0.5740061355835802,
+      "k1_auc": 0.5244177178344823,
+      "k2_auc": 0.5475173856133518,
+      "delta_pooled_vs_base": -0.004087370088223574,
+      "lgbm_weight": 0.6,
+      "alpha": 0.75
+    },
+    {
+      "label": "base_plus_aggr_alpha_1",
+      "n_rows": 23529,
+      "pooled_auc": 0.5725460753670313,
+      "k1_auc": 0.521686580783804,
+      "k2_auc": 0.5456741091870168,
+      "delta_pooled_vs_base": -0.005547430304772449,
+      "lgbm_weight": 0.6,
+      "alpha": 1.0
+    },
+    {
+      "label": "nested_global",
+      "n_rows": 23529,
+      "pooled_auc": 0.5778005933883282,
+      "k1_auc": 0.5351987509109422,
+      "k2_auc": 0.5489265335145308,
+      "delta_pooled_vs_base": -0.00029291228347549936,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    },
+    {
+      "label": "nested_per_prefix",
+      "n_rows": 23529,
+      "pooled_auc": 0.5780258859373186,
+      "k1_auc": 0.5351453624421079,
+      "k2_auc": 0.5495772097103664,
+      "delta_pooled_vs_base": -6.761973448510261e-05,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    },
+    {
+      "label": "nested_k2_only",
+      "n_rows": 23529,
+      "pooled_auc": 0.5785920563505296,
+      "k1_auc": 0.536960967931303,
+      "k2_auc": 0.5495772097103664,
+      "delta_pooled_vs_base": 0.0004985506787258398,
+      "lgbm_weight": NaN,
+      "alpha": NaN
+    }
+  ],
+  "leakage_policy": "k1 projection uses only serve-observable state; k2 projection uses serve+receive-observable state; all prior tables are fold-local with validation rally IDs excluded."
+}

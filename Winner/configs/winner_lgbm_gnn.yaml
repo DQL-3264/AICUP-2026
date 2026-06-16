@@ -1,0 +1,58 @@
+model:
+  target: serverGetPoint
+  scope: full_prefix_routed_winner
+  routes:
+    k1: "0.6 * p_lgbm + 0.4 * p_gnn"
+    k2: "sigmoid(logit(base) + 0.28 * (logit(p_aggression) - logit(0.5)))"
+    k3_plus: "sigmoid(0.30 * logit(p_d) + 0.14 * logit(p_gnn) + 0.12 * logit(p_hmm) + 0.44 * logit(p_player))"
+
+lightgbm:
+  objective: binary
+  metric: auc
+  learning_rate: 0.05
+  num_leaves: 63
+  min_data_in_leaf: 50
+  feature_fraction: 0.8
+  bagging_fraction: 0.8
+  bagging_freq: 5
+  lambda_l2: 1.0
+  num_boost_round: 300
+  early_stopping_rounds: 30
+
+gnn:
+  max_prefix_len: 2
+  input_shape: [N, 2, 13]
+  emb_dim: 16
+  hidden_dim: 64
+  num_layers: 2
+  position_emb_dim: 8
+  dropout: 0.15
+  epochs: 80
+  min_epochs: 5
+  patience: 12
+  batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+
+prior:
+  name: aggression
+  smoothing_alpha: 8.0
+  min_count: 8
+  inference_alpha: 0.28
+
+long_prefix:
+  route: prefix_len>=3
+  sequence_model: TCN-LSTM
+  graph_model: Temporal GNN
+  input_shapes:
+    cat_sequence: [N, 7, 7]
+    num_sequence: [N, 7, 1]
+    sequence_context: [N, 31]
+    graph_context: [N, 46]
+    priors: [N, 3]
+  weights:
+    p_d: 0.30
+    p_gnn: 0.14
+    p_hmm: 0.12
+    p_player: 0.44

@@ -1,0 +1,507 @@
+{
+  "experiment": "winner_feature_select",
+  "note": "Exploratory OOF feature screening for winner AUC only; selected subsets need rerun confirmation.",
+  "config": {
+    "buckets": "1,2",
+    "folds": "0,1,2,3,4",
+    "variants": "baseline,graph,player,player_graph",
+    "train_csv": "data/raw/train.csv",
+    "feature_dir": "data/processed/sliding",
+    "out_dir": "outputs/prefix_trees/winner_graph_embed_prefix12_5fold",
+    "alpha": 1.0,
+    "min_count": 5,
+    "player_smoothing": 8.0,
+    "graph_smoothing": 8.0,
+    "graph_components": 8,
+    "strict_first_only": true,
+    "num_threads": 8,
+    "num_boost_round": 300,
+    "early_stopping_rounds": 30,
+    "max_rows_per_bucket": 0,
+    "seed": 2026
+  },
+  "results": {
+    "k1": {
+      "baseline": {
+        "bucket_k": 1,
+        "variant": "baseline",
+        "groups": [],
+        "n_rows": 13084,
+        "n_oof_rows": 13084,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5332304515946537,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 10551,
+            "n_val": 2533,
+            "n_features": 168,
+            "winner_auc": 0.5312503117175889,
+            "best_iter": 13
+          },
+          {
+            "fold": 1,
+            "n_train": 10402,
+            "n_val": 2682,
+            "n_features": 168,
+            "winner_auc": 0.5377085029609756,
+            "best_iter": 11
+          },
+          {
+            "fold": 2,
+            "n_train": 10555,
+            "n_val": 2529,
+            "n_features": 168,
+            "winner_auc": 0.538138295606326,
+            "best_iter": 35
+          },
+          {
+            "fold": 3,
+            "n_train": 10499,
+            "n_val": 2585,
+            "n_features": 168,
+            "winner_auc": 0.5261920524638609,
+            "best_iter": 5
+          },
+          {
+            "fold": 4,
+            "n_train": 10329,
+            "n_val": 2755,
+            "n_features": 168,
+            "winner_auc": 0.5351642330752859,
+            "best_iter": 13
+          }
+        ],
+        "delta_vs_baseline": 0.0
+      },
+      "graph": {
+        "bucket_k": 1,
+        "variant": "graph",
+        "groups": [
+          "graph"
+        ],
+        "n_rows": 13084,
+        "n_oof_rows": 13084,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5305415950309016,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 10551,
+            "n_val": 2533,
+            "n_features": 195,
+            "winner_auc": 0.5409341303328645,
+            "best_iter": 55
+          },
+          {
+            "fold": 1,
+            "n_train": 10402,
+            "n_val": 2682,
+            "n_features": 195,
+            "winner_auc": 0.5361148373576796,
+            "best_iter": 4
+          },
+          {
+            "fold": 2,
+            "n_train": 10555,
+            "n_val": 2529,
+            "n_features": 195,
+            "winner_auc": 0.5201252471488607,
+            "best_iter": 24
+          },
+          {
+            "fold": 3,
+            "n_train": 10499,
+            "n_val": 2585,
+            "n_features": 195,
+            "winner_auc": 0.5218240618474849,
+            "best_iter": 5
+          },
+          {
+            "fold": 4,
+            "n_train": 10329,
+            "n_val": 2755,
+            "n_features": 195,
+            "winner_auc": 0.5433193531275295,
+            "best_iter": 8
+          }
+        ],
+        "delta_vs_baseline": -0.0026888565637520623
+      },
+      "player": {
+        "bucket_k": 1,
+        "variant": "player",
+        "groups": [
+          "player"
+        ],
+        "n_rows": 13084,
+        "n_oof_rows": 13084,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5269632697390066,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 10551,
+            "n_val": 2533,
+            "n_features": 176,
+            "winner_auc": 0.5341748461361981,
+            "best_iter": 2
+          },
+          {
+            "fold": 1,
+            "n_train": 10402,
+            "n_val": 2682,
+            "n_features": 176,
+            "winner_auc": 0.5247748123528967,
+            "best_iter": 2
+          },
+          {
+            "fold": 2,
+            "n_train": 10555,
+            "n_val": 2529,
+            "n_features": 176,
+            "winner_auc": 0.5395892379670769,
+            "best_iter": 2
+          },
+          {
+            "fold": 3,
+            "n_train": 10499,
+            "n_val": 2585,
+            "n_features": 176,
+            "winner_auc": 0.5224183340469397,
+            "best_iter": 40
+          },
+          {
+            "fold": 4,
+            "n_train": 10329,
+            "n_val": 2755,
+            "n_features": 176,
+            "winner_auc": 0.5429318066060963,
+            "best_iter": 14
+          }
+        ],
+        "delta_vs_baseline": -0.006267181855647008
+      },
+      "player_graph": {
+        "bucket_k": 1,
+        "variant": "player_graph",
+        "groups": [
+          "player",
+          "graph"
+        ],
+        "n_rows": 13084,
+        "n_oof_rows": 13084,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5223036350251086,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 10551,
+            "n_val": 2533,
+            "n_features": 203,
+            "winner_auc": 0.5370295558149045,
+            "best_iter": 49
+          },
+          {
+            "fold": 1,
+            "n_train": 10402,
+            "n_val": 2682,
+            "n_features": 203,
+            "winner_auc": 0.5327492580876235,
+            "best_iter": 2
+          },
+          {
+            "fold": 2,
+            "n_train": 10555,
+            "n_val": 2529,
+            "n_features": 203,
+            "winner_auc": 0.4979338480545093,
+            "best_iter": 1
+          },
+          {
+            "fold": 3,
+            "n_train": 10499,
+            "n_val": 2585,
+            "n_features": 203,
+            "winner_auc": 0.514681401738801,
+            "best_iter": 2
+          },
+          {
+            "fold": 4,
+            "n_train": 10329,
+            "n_val": 2755,
+            "n_features": 203,
+            "winner_auc": 0.5370623392487673,
+            "best_iter": 19
+          }
+        ],
+        "delta_vs_baseline": -0.010926816569545084
+      }
+    },
+    "k2": {
+      "baseline": {
+        "bucket_k": 2,
+        "variant": "baseline",
+        "groups": [],
+        "n_rows": 10445,
+        "n_oof_rows": 10445,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5407694135044163,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 8408,
+            "n_val": 2037,
+            "n_features": 168,
+            "winner_auc": 0.5464692208632403,
+            "best_iter": 6
+          },
+          {
+            "fold": 1,
+            "n_train": 8226,
+            "n_val": 2219,
+            "n_features": 168,
+            "winner_auc": 0.539489728129704,
+            "best_iter": 25
+          },
+          {
+            "fold": 2,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 168,
+            "winner_auc": 0.5532953612479474,
+            "best_iter": 55
+          },
+          {
+            "fold": 3,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 168,
+            "winner_auc": 0.5564990378554129,
+            "best_iter": 82
+          },
+          {
+            "fold": 4,
+            "n_train": 8280,
+            "n_val": 2165,
+            "n_features": 168,
+            "winner_auc": 0.5197288421426353,
+            "best_iter": 24
+          }
+        ],
+        "delta_vs_baseline": 0.0
+      },
+      "graph": {
+        "bucket_k": 2,
+        "variant": "graph",
+        "groups": [
+          "graph"
+        ],
+        "n_rows": 10445,
+        "n_oof_rows": 10445,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5236643669525983,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 8408,
+            "n_val": 2037,
+            "n_features": 195,
+            "winner_auc": 0.5216447853123833,
+            "best_iter": 9
+          },
+          {
+            "fold": 1,
+            "n_train": 8226,
+            "n_val": 2219,
+            "n_features": 195,
+            "winner_auc": 0.5078756611754417,
+            "best_iter": 34
+          },
+          {
+            "fold": 2,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 195,
+            "winner_auc": 0.5318385673234812,
+            "best_iter": 2
+          },
+          {
+            "fold": 3,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 195,
+            "winner_auc": 0.5375998432367871,
+            "best_iter": 3
+          },
+          {
+            "fold": 4,
+            "n_train": 8280,
+            "n_val": 2165,
+            "n_features": 195,
+            "winner_auc": 0.5337407358097014,
+            "best_iter": 4
+          }
+        ],
+        "delta_vs_baseline": -0.017105046551817993
+      },
+      "player": {
+        "bucket_k": 2,
+        "variant": "player",
+        "groups": [
+          "player"
+        ],
+        "n_rows": 10445,
+        "n_oof_rows": 10445,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5252252206746659,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 8408,
+            "n_val": 2037,
+            "n_features": 176,
+            "winner_auc": 0.5291852299327947,
+            "best_iter": 71
+          },
+          {
+            "fold": 1,
+            "n_train": 8226,
+            "n_val": 2219,
+            "n_features": 176,
+            "winner_auc": 0.5178956751347579,
+            "best_iter": 1
+          },
+          {
+            "fold": 2,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 176,
+            "winner_auc": 0.5387843801313629,
+            "best_iter": 22
+          },
+          {
+            "fold": 3,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 176,
+            "winner_auc": 0.5130490859626422,
+            "best_iter": 1
+          },
+          {
+            "fold": 4,
+            "n_train": 8280,
+            "n_val": 2165,
+            "n_features": 176,
+            "winner_auc": 0.5446940043491768,
+            "best_iter": 26
+          }
+        ],
+        "delta_vs_baseline": -0.015544192829750392
+      },
+      "player_graph": {
+        "bucket_k": 2,
+        "variant": "player_graph",
+        "groups": [
+          "player",
+          "graph"
+        ],
+        "n_rows": 10445,
+        "n_oof_rows": 10445,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "winner_auc": 0.5227070647653942,
+        "fold_reports": [
+          {
+            "fold": 0,
+            "n_train": 8408,
+            "n_val": 2037,
+            "n_features": 203,
+            "winner_auc": 0.5361241328922368,
+            "best_iter": 9
+          },
+          {
+            "fold": 1,
+            "n_train": 8226,
+            "n_val": 2219,
+            "n_features": 203,
+            "winner_auc": 0.5082729971324537,
+            "best_iter": 85
+          },
+          {
+            "fold": 2,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 203,
+            "winner_auc": 0.5295207307060755,
+            "best_iter": 9
+          },
+          {
+            "fold": 3,
+            "n_train": 8433,
+            "n_val": 2012,
+            "n_features": 203,
+            "winner_auc": 0.5301193764307754,
+            "best_iter": 3
+          },
+          {
+            "fold": 4,
+            "n_train": 8280,
+            "n_val": 2165,
+            "n_features": 203,
+            "winner_auc": 0.5312887764611902,
+            "best_iter": 46
+          }
+        ],
+        "delta_vs_baseline": -0.018062348739022127
+      }
+    }
+  }
+}

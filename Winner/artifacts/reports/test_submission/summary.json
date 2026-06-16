@@ -1,0 +1,60 @@
+{
+  "test_csv": "/workspace/AIICU/data/raw/test.csv",
+  "out_csv": "/workspace/AIICU/outputs/submissions/current_best_server_get_point_test/server_get_point_test.csv",
+  "detail_csv": "/workspace/AIICU/outputs/submissions/current_best_server_get_point_test/server_get_point_test_details.csv",
+  "n_raw_rows": 5668,
+  "n_rallies": 1845,
+  "prefix_counts": {
+    "1": 508,
+    "2": 475,
+    "3": 308,
+    "4": 187,
+    "5": 137,
+    "6": 76,
+    "7": 63,
+    "8": 30,
+    "9": 13,
+    "10": 14,
+    "11": 8,
+    "12": 8,
+    "13": 5,
+    "14": 4,
+    "15": 3,
+    "16": 3,
+    "18": 1,
+    "19": 1,
+    "24": 1
+  },
+  "route_counts": {
+    "long_nested_mean_weights_d0.30_gnn0.14_hmm0.12_player0.44": 862,
+    "short_k1_base": 508,
+    "short_k2_aggr_alpha_0.280": 475
+  },
+  "serverGetPoint_stats": {
+    "min": 0.33181119551044924,
+    "max": 0.7344833536724815,
+    "mean": 0.5290123433193801,
+    "std": 0.07466008217297974
+  },
+  "short_gnn_oov_token_counts": {
+    "gamePlayerId": 142,
+    "gamePlayerOtherId": 133
+  },
+  "short_recipe": "p_base=0.6*p_lgbm+0.4*p_gnn; k1 keeps p_base; k2 applies mean nested k2 aggression alpha",
+  "long_recipe": {
+    "nested_mean_weights": {
+      "p_d": 0.3,
+      "p_gnn": 0.13999999999999999,
+      "p_hmm": 0.12,
+      "p_player": 0.44000000000000006
+    }
+  },
+  "artifacts": {
+    "short_gnn_checkpoints": "outputs/prefix_trees/short_prefix_feature_gnn/fold*.pt",
+    "short_lgbm": "retrained 5-fold baseline LGBM from firstk_features_k1/k2.pkl",
+    "short_aggression_decisions": "outputs/prefix_trees/winner_lgbm_gnn_aggression_blend_v2/nested_param_decisions.csv",
+    "long_d_checkpoints": "outputs/checkpoints_d_tactical_compare_5fold/d_tcn_lstm_ctx_fold*.pt",
+    "long_gnn_checkpoints": "outputs/checkpoints_long_prefix_gnn_hmm_player_tactical_5fold/long_feature_gnn_fold*.pt",
+    "long_blend_decisions": "outputs/winner_long_prefix_tactical_d_blend_5fold/nested_grid_decisions.csv"
+  }
+}

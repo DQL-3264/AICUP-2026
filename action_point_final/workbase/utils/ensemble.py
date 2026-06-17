@@ -41,12 +41,12 @@ def positive_class_proba(probs):
 
 def align(probs, src_classes, all_classes):
     """Align prediction probabilities to a unified class label space.
-    
+
     Args:
         probs: (N, num_src_classes) probability array
         src_classes: list of class IDs corresponding to columns of probs
         all_classes: unified list of class IDs
-        
+
     Returns:
         Aligned probability array of shape (N, len(all_classes)).
     """

@@ -1,0 +1,35 @@
+# Python generated files
+__pycache__/
+*.py[oc]
+
+# Local final generated artifacts
+_runs/
+runs/
+outputs/
+checkpoints/
+reports/
+submissions/
+logs/
+
+# Local data payloads; keep data/README.md tracked
+data/raw/
+data/processed/
+data/*.csv
+data/*.zip
+
+# Model and prediction caches
+*.pt
+*.pth
+*.npz
+*.pkl
+
+# Keep the shipped final weights bundle tracked
+!weights/
+!weights/checkpoints/
+!weights/checkpoints/**/
+!weights/checkpoints/final_weights_manifest.json
+!weights/checkpoints/**/*.pt
+
+# Local environment files
+.venv/
+.env

@@ -1,0 +1,463 @@
+{
+  "bundle": "final_weights",
+  "entries": [
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_baseline/fold0.pt",
+      "expected_role": "action_baseline_checkpoint",
+      "family": "action_baseline",
+      "file_size": 1472849,
+      "fold": 0,
+      "member": "baseline25",
+      "sha256": "c3a9da86bee361c101886ca7f9989f01fe1257e79a32b3ea67c0e0abfdeb0884",
+      "source_path": "action_point_final/weights/checkpoints/action_baseline/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_baseline/fold1.pt",
+      "expected_role": "action_baseline_checkpoint",
+      "family": "action_baseline",
+      "file_size": 1472849,
+      "fold": 1,
+      "member": "baseline25",
+      "sha256": "1fbbb2a9a20f42fc2fb6214bdd4ce97d882c8acfeaedb3c585fd7e04e040546a",
+      "source_path": "action_point_final/weights/checkpoints/action_baseline/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_baseline/fold2.pt",
+      "expected_role": "action_baseline_checkpoint",
+      "family": "action_baseline",
+      "file_size": 1472849,
+      "fold": 2,
+      "member": "baseline25",
+      "sha256": "fa4993cd98d89da58085f921ea97bcbf43dad80fdd23967bbe699789dc342f2e",
+      "source_path": "action_point_final/weights/checkpoints/action_baseline/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_baseline/fold3.pt",
+      "expected_role": "action_baseline_checkpoint",
+      "family": "action_baseline",
+      "file_size": 1472849,
+      "fold": 3,
+      "member": "baseline25",
+      "sha256": "7eb8991ae2087c85221ca97af564ab0ce0a6f2263edb7594efa5ec27885c176a",
+      "source_path": "action_point_final/weights/checkpoints/action_baseline/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_baseline/fold4.pt",
+      "expected_role": "action_baseline_checkpoint",
+      "family": "action_baseline",
+      "file_size": 1472849,
+      "fold": 4,
+      "member": "baseline25",
+      "sha256": "120ab9adcc1936d41bf6eb4b8728dbc1baae5656324e8775c98a5968d2a44d12",
+      "source_path": "action_point_final/weights/checkpoints/action_baseline/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold0.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1597575,
+      "fold": 0,
+      "member": "baseline",
+      "sha256": "d80a2836e71e5c409db0fc3fc18b8f56c3ca97e8ec5d36ac89977d1192fed8cc",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold1.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1600051,
+      "fold": 1,
+      "member": "baseline",
+      "sha256": "8214d9866b6364b0375dab3bfea4aee4b6e36774dad7d24714aadb2a6e550da6",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold2.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1600051,
+      "fold": 2,
+      "member": "baseline",
+      "sha256": "0af3c68d0677896752da5a0c89f66c88cea9e8ffd5aa676d25ed1a7135ef99d5",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold3.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1600051,
+      "fold": 3,
+      "member": "baseline",
+      "sha256": "35a5b13842b5e89229fc9f96c45fc10b91684d4b3653cc52ed6601a3d60d533b",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold4.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1600051,
+      "fold": 4,
+      "member": "baseline",
+      "sha256": "907e113111bcecd4bf550ebc5ccf04fd52554f0f55b7fb83a40875751cc05a35",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/baseline/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold0.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 2188466,
+      "fold": 0,
+      "member": "hgt_lite",
+      "sha256": "caf824c0192803df56fc13e36de15c0d6d1108159287245a73119fdb5072287d",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold1.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 2188466,
+      "fold": 1,
+      "member": "hgt_lite",
+      "sha256": "65ef64c6743f6e310031b91b1d13d00d425de817b330d6b18fb117e0becc2445",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold2.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 2188466,
+      "fold": 2,
+      "member": "hgt_lite",
+      "sha256": "b5393840bdbd0a5ec02c201f0452e964caf9ff287d5974d52e93baf5eea4d99e",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold3.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 2188466,
+      "fold": 3,
+      "member": "hgt_lite",
+      "sha256": "9868fd9b29439450dbb3158c9b22b1d4d039e4e652242123e3ce3b567d4117f8",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold4.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 2188466,
+      "fold": 4,
+      "member": "hgt_lite",
+      "sha256": "90da7b5aad7ee179d7589b3453fd86b9a1ed4d8d39aaaeff01d768fe937595eb",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/hgt_lite/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold0.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1636187,
+      "fold": 0,
+      "member": "interaction_fm",
+      "sha256": "8208d63b6769ae504ad5142f39f5cc60de24b239f409ba0ed7c79a0e04d918bc",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold1.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1636187,
+      "fold": 1,
+      "member": "interaction_fm",
+      "sha256": "8d8ca03bb58d6ad583d3e710a4a24d80ad834fca910edc48cc53ce266b566ead",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold2.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1636187,
+      "fold": 2,
+      "member": "interaction_fm",
+      "sha256": "4d29898125db6029e346e4763ea29786a20e4a90ce5b074ae696108b2992bffb",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold3.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1636187,
+      "fold": 3,
+      "member": "interaction_fm",
+      "sha256": "b94aa35bc416836ebe1a7c6be305fb77606a93ec05d704c5b68da81047d4635a",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold4.pt",
+      "expected_role": "point_vote_checkpoint",
+      "family": "point_vote",
+      "file_size": 1636187,
+      "fold": 4,
+      "member": "interaction_fm",
+      "sha256": "59e92f42217b99c01b13f6e4a820c70dcc77956e82c9c1d783716548cfc76da2",
+      "source_path": "action_point_final/weights/checkpoints/point_actionhidden_vote15/interaction_fm/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/class3_gate/fold0.pt",
+      "expected_role": "class3_gate_checkpoint",
+      "family": "class3_gate",
+      "file_size": 1371891,
+      "fold": 0,
+      "member": "class3_gate",
+      "sha256": "e3d4f8630ae82f27bab77bb01b60c9228a776eb55eca205e4e84ca48c9c607e1",
+      "source_path": "action_point_final/weights/checkpoints/class3_gate/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/class3_gate/fold1.pt",
+      "expected_role": "class3_gate_checkpoint",
+      "family": "class3_gate",
+      "file_size": 1371891,
+      "fold": 1,
+      "member": "class3_gate",
+      "sha256": "8175933d8ccb852601b67ed323057b7d4b0b777b81ba64192b24973001b3f4b3",
+      "source_path": "action_point_final/weights/checkpoints/class3_gate/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/class3_gate/fold2.pt",
+      "expected_role": "class3_gate_checkpoint",
+      "family": "class3_gate",
+      "file_size": 1371891,
+      "fold": 2,
+      "member": "class3_gate",
+      "sha256": "5ba24e5419a83e35e862ac1e4e1c9af1ebf5247db807a3160fe6450d3a1e3959",
+      "source_path": "action_point_final/weights/checkpoints/class3_gate/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/class3_gate/fold3.pt",
+      "expected_role": "class3_gate_checkpoint",
+      "family": "class3_gate",
+      "file_size": 1371891,
+      "fold": 3,
+      "member": "class3_gate",
+      "sha256": "af25188b47908502ff238efb093248e21f3cc25fe60d921ffe51d1978c5b21a1",
+      "source_path": "action_point_final/weights/checkpoints/class3_gate/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/class3_gate/fold4.pt",
+      "expected_role": "class3_gate_checkpoint",
+      "family": "class3_gate",
+      "file_size": 1371891,
+      "fold": 4,
+      "member": "class3_gate",
+      "sha256": "40a4cbe2579d2140052c9f0c91140d14798b7d41a3971a86c1407cc88f3fbf08",
+      "source_path": "action_point_final/weights/checkpoints/class3_gate/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold0.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1296249,
+      "fold": 0,
+      "member": "point_oof_stack",
+      "sha256": "23c790e258cede93b0993a0ea1fa3582f91f04ad23c0f3c06c7d7b1f26085d91",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold1.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1296249,
+      "fold": 1,
+      "member": "point_oof_stack",
+      "sha256": "e137b3a823d59c258a265387cdac24961c8c43332ef3faec2b3b0ab8c002eaf6",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold2.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1296249,
+      "fold": 2,
+      "member": "point_oof_stack",
+      "sha256": "6cb32f50fb51ce78739e76074fb5754920a1fcfa2c97c704ac8f7cc29f8c7d89",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold3.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1296249,
+      "fold": 3,
+      "member": "point_oof_stack",
+      "sha256": "3b244943cdf8ef6205f839b9601f69de566c15b76e1ec05da29a0af0dcb7fa1f",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold4.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1296185,
+      "fold": 4,
+      "member": "point_oof_stack",
+      "sha256": "30c509189c4dd1c25b39410971442a926c861ba8ea9b20d8cee28422360a22c5",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/point_oof_stack/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold0.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1857544,
+      "fold": 0,
+      "member": "hgtlite",
+      "sha256": "fef3886eff2146c3fbe9492e57bd8028859d1bfa4b7eeebe0c45dd2ef4fcbff3",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold1.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1857544,
+      "fold": 1,
+      "member": "hgtlite",
+      "sha256": "e2a62fcd8a6056d2ddeb4593f49b930335c07b1eb66b16091340b2957eb81cc4",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold2.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1857544,
+      "fold": 2,
+      "member": "hgtlite",
+      "sha256": "d279798339682e4d11c30c2b6e75f3a7681a996d1da7b30b8b44b63ce6dccf21",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold3.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1857544,
+      "fold": 3,
+      "member": "hgtlite",
+      "sha256": "8d15331b7b085181becadc1b4ccd2e7668b50da08583cf6de0d2a9136087f1a5",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold4.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 1857544,
+      "fold": 4,
+      "member": "hgtlite",
+      "sha256": "af40b867a248638fdfcceb18d0c593972c487b12c4e249c403b2c7d7df5dd2f3",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/hgtlite/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold0.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2264878,
+      "fold": 0,
+      "member": "fttoken",
+      "sha256": "dcb857bfbf526c1eb62a5962fe0a064fe13d0d4391dd34f80c2e51a5a85e54c4",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold1.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2264878,
+      "fold": 1,
+      "member": "fttoken",
+      "sha256": "b55ead1e1045b893c4e9f2525d120fd70a952178bb5a0fe7f508dca11ecdcaaa",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold2.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2264878,
+      "fold": 2,
+      "member": "fttoken",
+      "sha256": "bae076c559aaf20653812ec4e8a07b9723bc18b05bd359bc78a7ba24d63e8efa",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold3.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2264814,
+      "fold": 3,
+      "member": "fttoken",
+      "sha256": "db53d3fd2f4178381d535cd404adb0e9d6a2b7722287854fdc4215859fcb4b23",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold4.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2264814,
+      "fold": 4,
+      "member": "fttoken",
+      "sha256": "c72a63e47bf7808c083294c582a59adfe55d9720831d4d32b196770545356b4e",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken/fold4.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold0.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2266056,
+      "fold": 0,
+      "member": "fttoken_focal100",
+      "sha256": "8bcbe96d84e4fde4107573c905ddaa5fc96fe1a6c9888fd3dccd0f338f0a765f",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold0.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold1.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2266120,
+      "fold": 1,
+      "member": "fttoken_focal100",
+      "sha256": "c6bf0974951dfdd5bc667b4c1a2cf5a33bf14bca4154c2d2cd0c8c6f8c8781c1",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold1.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold2.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2266120,
+      "fold": 2,
+      "member": "fttoken_focal100",
+      "sha256": "fdb2ed1b36aa00b944361e66711c095fb10634b12c24566d52fa2229a04ca10a",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold2.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold3.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2266120,
+      "fold": 3,
+      "member": "fttoken_focal100",
+      "sha256": "11d4822383eace4cddf4495e67ccac92435412750f58efd196a423f5c8ce1d49",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold3.pt"
+    },
+    {
+      "destination_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold4.pt",
+      "expected_role": "action_pointback_checkpoint",
+      "family": "action_pointback",
+      "file_size": 2266120,
+      "fold": 4,
+      "member": "fttoken_focal100",
+      "sha256": "79c7eddc3c026f662ea51b08071daf4171cba2210518d992f45ab8ea53e68a5f",
+      "source_path": "action_point_final/weights/checkpoints/action_pointback/fttoken_focal100/fold4.pt"
+    }
+  ],
+  "entry_count": 45,
+  "generated_root": "action_point_final/weights",
+  "mode": "copy",
+  "notes": [
+    "winner weights are intentionally excluded from this action/point-only bundle",
+    "serverGetPoint is a neutral 0.5 placeholder seeded from data/test_new.csv rally order"
+  ],
+  "source_root": "action_point_final/weights/checkpoints"
+}

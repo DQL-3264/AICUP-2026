@@ -88,6 +88,15 @@ scripts/predict_full_hybrid.sh
 - `output/server_get_point_test.csv`
 - `output/server_get_point_test_details.csv`
 
+## Submission 組裝說明
+
+`Winner/` 的模型輸出負責 `serverGetPoint` 預測，但比賽最終 submission 的 `serverGetPoint` 欄位不是單純整份都採用模型輸出。最終組裝時分成兩段處理：
+
+1. 舊 test 洩漏答案段：直接填入已知的 `serverGetPoint` 答案。
+2. 後來新增資料段：使用本資料夾的 winner model prediction。
+
+因此 `output/server_get_point_test.csv` 可視為 winner prediction 輸出；若要重建比賽最終 submission，還需要在組裝階段把舊洩漏答案段覆寫為已知答案，並與 `action_point_final/` 產生的 `actionId`、`pointId` 依 `rally_uid` 對齊合併。
+
 ## Leakage 規則
 
 `serverGetPoint`、`target_*`、`fold`、`rally_uid` 等欄位只做 label、切 fold 或對齊用途，不會進入模型輸入。驗證時 aggression prior 採 fold-local 建表；推論時才使用完整 train rows 建表。

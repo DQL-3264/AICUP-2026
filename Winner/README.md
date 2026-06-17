@@ -1,6 +1,6 @@
 # Winner: Full Winner Hybrid
 
-這個資料夾是獨立的 winner-only 環境，整理完整 `serverGetPoint` prefix-routed hybrid。它不依賴外層 `workbase`、`AIICU` 或 `/workspace/AICPU` 路徑。
+這個資料夾是獨立的 winner-only 環境，整理完整 `serverGetPoint` prefix-routed hybrid。
 
 ## 結構
 
